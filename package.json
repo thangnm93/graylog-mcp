@@ -1,11 +1,11 @@
 {
     "name": "@thangnm93/graylog-mcp",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "description": "Model Context Protocol (MCP) server for Graylog log searching with distributed tracing. Search logs, trace requests across services, get surrounding context, and debug production issues.",
     "main": "src/index.js",
     "type": "module",
     "bin": {
-        "graylog-mcp": "src/index.js"
+        "@thangnm93/graylog-mcp": "src/index.js"
     },
     "files": [
         "src/",

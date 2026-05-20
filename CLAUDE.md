@@ -15,7 +15,7 @@ npm start
 # Development with auto-reload
 npm run dev
 
-# Run all tests (54 tests, no dependencies required)
+# Run all tests (no dependencies required)
 npm test
 
 # Unit tests only (no Graylog instance needed)
@@ -27,8 +27,16 @@ INTEGRATION_TESTS=true BASE_URL=https://graylog.example.com API_TOKEN=xxx npm ru
 # Watch mode
 npm run test:watch
 
-# Syntax check
+# Syntax check both source files
 npm run lint
+
+# Build (lint + unit tests) — runs automatically before publish
+npm run build
+
+# Publish to npmjs (bumps version, runs build, then publishes)
+npm run release:patch   # x.y.Z
+npm run release:minor   # x.Y.0
+npm run release:major   # X.0.0
 ```
 
 Tests use Node.js's built-in `--test` runner. No Jest, no Mocha.

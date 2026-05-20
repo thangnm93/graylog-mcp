@@ -1,0 +1,14 @@
+{
+    "mcpServers": {
+        "graylog": {
+            "command": "node",
+            "args": [
+              "/path/to/graylog-mcp/src/index.js"
+            ],
+            "env": {
+              "BASE_URL": "https://graylog.example.com",
+              "API_TOKEN": "your_api_token_here"
+            }
+          }
+    }
+}

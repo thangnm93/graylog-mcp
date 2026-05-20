@@ -1,0 +1,59 @@
+{
+    "name": "graylog-mcp",
+    "version": "2.2.1",
+    "description": "Model Context Protocol (MCP) server for Graylog log searching with distributed tracing. Search logs, trace requests across services, get surrounding context, and debug production issues.",
+    "main": "src/index.js",
+    "type": "module",
+    "bin": {
+        "graylog-mcp": "src/index.js"
+    },
+    "files": [
+        "src/",
+        "example-config.json",
+        "LICENSE",
+        "README.md",
+        "CHANGELOG.md",
+        "server.json"
+    ],
+    "scripts": {
+        "start": "node src/index.js",
+        "dev": "node --watch src/index.js",
+        "test": "node --test test/*.test.js",
+        "test:unit": "node --test test/helpers.test.js test/validation.test.js test/mcp-protocol.test.js",
+        "test:integration": "INTEGRATION_TESTS=true node --test test/integration.test.js",
+        "test:watch": "node --test --watch test/*.test.js",
+        "lint": "node --check src/index.js"
+    },
+    "keywords": [
+        "mcp",
+        "model-context-protocol",
+        "graylog",
+        "logging",
+        "log-search",
+        "debugging",
+        "elasticsearch",
+        "production-debugging",
+        "observability",
+        "error-tracking",
+        "distributed-tracing",
+        "trace-id",
+        "microservices"
+    ],
+    "author": "Thang Nguyen <https://github.com/thangnm93>",
+    "license": "MIT",
+    "dependencies": {
+        "@modelcontextprotocol/sdk": "^1.0.0",
+        "axios": "^1.7.0"
+    },
+    "engines": {
+        "node": ">=18.0.0"
+    },
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/thangnm93/graylog-mcp.git"
+    },
+    "bugs": {
+        "url": "https://github.com/thangnm93/graylog-mcp/issues"
+    },
+    "homepage": "https://github.com/thangnm93/graylog-mcp#readme"
+}
